@@ -1,0 +1,49 @@
+{
+  "train_loss": [
+    1.3926,
+    0.2162,
+    0.0203,
+    0.0057,
+    0.0033
+  ],
+  "val_loss": [
+    0.4869,
+    0.0279,
+    0.0044,
+    0.0019,
+    0.0013
+  ],
+  "val_metrics": [
+    {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0
+    }
+  ],
+  "test_metrics": {
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "model_params": 275721
+}

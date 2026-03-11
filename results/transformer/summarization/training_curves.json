@@ -1,0 +1,49 @@
+{
+  "train_loss": [
+    8.2497,
+    5.9614,
+    4.3032,
+    3.3787,
+    2.7412
+  ],
+  "val_loss": [
+    6.4165,
+    4.2399,
+    3.1905,
+    2.6331,
+    2.2416
+  ],
+  "val_metrics": [
+    {
+      "rouge1": 0.0,
+      "rouge2": 0.0,
+      "rougeL": 0.0
+    },
+    {
+      "rouge1": 0.1338,
+      "rouge2": 0.029,
+      "rougeL": 0.1338
+    },
+    {
+      "rouge1": 0.0,
+      "rouge2": 0.0,
+      "rougeL": 0.0
+    },
+    {
+      "rouge1": 0.0,
+      "rouge2": 0.0,
+      "rougeL": 0.0
+    },
+    {
+      "rouge1": 0.0,
+      "rouge2": 0.0,
+      "rougeL": 0.0
+    }
+  ],
+  "test_metrics": {
+    "rouge1": 0.0,
+    "rouge2": 0.0,
+    "rougeL": 0.0
+  },
+  "model_params": 3743040
+}
